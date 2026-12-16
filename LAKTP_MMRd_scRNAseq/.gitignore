@@ -1,0 +1,31 @@
+# Track only the study matrices and data documentation under data/
+/data/*
+!/data/README.md
+!/data/LAKTP_WT_barcodes.tsv.gz
+!/data/LAKTP_WT_features.tsv.gz
+!/data/LAKTP_WT_matrix.mtx.gz
+!/data/LAKTP_WTPD1_barcodes.tsv.gz
+!/data/LAKTP_WTPD1_features.tsv.gz
+!/data/LAKTP_WTPD1_matrix.mtx.gz
+!/data/LAKTP_Mlh1Msh2dKO_barcodes.tsv.gz
+!/data/LAKTP_Mlh1Msh2dKO_features.tsv.gz
+!/data/LAKTP_Mlh1Msh2dKO_matrix.mtx.gz
+!/data/LAKTP_Mlh1Msh2dKOPD1_barcodes.tsv.gz
+!/data/LAKTP_Mlh1Msh2dKOPD1_features.tsv.gz
+!/data/LAKTP_Mlh1Msh2dKOPD1_matrix.mtx.gz
+
+# Generated outputs and local files
+/results/
+/diagnostics/
+*.rds
+*.RData
+*.Rhistory
+*.Ruserdata
+.Rproj.user/
+.Renviron
+.Rprofile
+Rplots.pdf
+*.log
+.DS_Store
+Thumbs.db
+__MACOSX/

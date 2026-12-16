@@ -1,0 +1,5 @@
+sample_id,features,input,fail_genes,fail_UMI,fail_mt,retained
+WT,33696,3872,60,0,213,3659
+WTPD1,33696,2283,84,0,147,2136
+Mlh1Msh2dKO,33696,3235,27,0,109,3125
+Mlh1Msh2dKOPD1,33696,2125,45,0,98,2025

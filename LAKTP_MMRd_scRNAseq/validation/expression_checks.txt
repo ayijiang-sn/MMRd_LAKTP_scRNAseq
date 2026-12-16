@@ -1,0 +1,6 @@
+Verified 189 entries in DotPlot_CD8_subtype_markers_data.csv
+Verified 36 entries in DotPlot_total_CD8_effector_genes_by_sample_data.csv
+Verified 24 entries in DotPlot_total_CD8_NKG2D_related_genes_by_sample_data.csv
+Verified 44 entries in DotPlot_total_CD8_chemokine_receptors_by_sample_data.csv
+Verified 60 entries in DotPlot_tumor_ISG_by_sample_data.csv
+Verified 636 entries in DotPlot_myeloid_subtype_markers_data.csv
